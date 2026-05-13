@@ -1,0 +1,54 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+ipch/
+
+# Build outputs
+x64/
+x86/
+Debug/
+Release/
+bin/
+obj/
+build/
+out/
+
+# Compiled binaries
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.obj
+
+# Logs
+*.log
+logs/
+edr_cpp_agent.log
+
+# Dumps / memory artifacts
+*.dmp
+*.dump
+*.raw
+*.mem
+*.vmem
+
+# Malware samples / lab artifacts
+samples/
+malware/
+malware_samples/
+quarantine/
+
+# Python cache if later added
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS files
+Thumbs.db
+.DS_Store
